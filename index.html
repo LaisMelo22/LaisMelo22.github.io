@@ -48,7 +48,6 @@
       margin: 0 auto;
     }
 
-    /* Header / Nav */
     header {
       position: sticky;
       top: 0;
@@ -87,7 +86,6 @@
       color: var(--text);
     }
 
-    /* Hero */
     .hero {
       padding: 5rem 0 4rem;
       display: flex;
@@ -196,7 +194,6 @@
       transform: translateY(-1px);
     }
 
-    /* Sections */
     section {
       padding: 4rem 0;
     }
@@ -214,7 +211,6 @@
       font-size: 0.98rem;
     }
 
-    /* Sobre */
     .about-grid {
       display: grid;
       grid-template-columns: 1.3fr 1fr;
@@ -263,7 +259,6 @@
       color: var(--text-muted);
     }
 
-    /* Filters */
     .filters {
       display: flex;
       flex-wrap: wrap;
@@ -290,7 +285,6 @@
       border-color: var(--accent);
     }
 
-    /* Projects Grid */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -315,7 +309,7 @@
     }
 
     .project-card.hidden {
-      display: none;
+      display: none !important;
     }
 
     .project-thumb {
@@ -385,7 +379,6 @@
       text-decoration: underline;
     }
 
-    /* Skills */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -413,7 +406,6 @@
       gap: 0.35rem;
     }
 
-    /* Contact / Footer */
     .contact-box {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -546,14 +538,15 @@
       <p class="section-subtitle">Filtre por área para explorar as soluções que desenvolvi.</p>
 
       <div class="filters">
-        <button class="filter-btn active" data-filter="all">Todos</button>
-        <button class="filter-btn" data-filter="dados">Dados & SQL</button>
-        <button class="filter-btn" data-filter="bi">Power BI</button>
-        <button class="filter-btn" data-filter="ia">IA & Automação</button>
-        <button class="filter-btn" data-filter="python">Python</button>
+        <button type="button" class="filter-btn active" data-filter="all">Todos</button>
+        <button type="button" class="filter-btn" data-filter="dados">Dados & SQL</button>
+        <button type="button" class="filter-btn" data-filter="bi">Power BI</button>
+        <button type="button" class="filter-btn" data-filter="ia">IA & Automação</button>
+        <button type="button" class="filter-btn" data-filter="python">Python</button>
       </div>
 
       <div class="projects-grid">
+        <!-- Card 1 -->
         <article class="project-card" data-category="ia bi dados">
           <img class="project-thumb" src="assets/dashboard.png" alt="Dashboard de Inteligência Competitiva" onerror="this.style.display='none'">
           <div class="project-content">
@@ -574,6 +567,7 @@
           </div>
         </article>
 
+        <!-- Card 2 -->
         <article class="project-card" data-category="ia python">
           <img class="project-thumb" src="assets/interface.png" alt="Avaliador de Respostas de LLMs" onerror="this.style.display='none'">
           <div class="project-content">
@@ -594,6 +588,7 @@
           </div>
         </article>
 
+        <!-- Card 3 -->
         <article class="project-card" data-category="bi dados">
           <img class="project-thumb" src="assets/logistica_geral.png" alt="Dashboard de Logística OTD" onerror="this.style.display='none'">
           <div class="project-content">
@@ -606,4 +601,151 @@
               <div class="tags">
                 <span class="tag">Power BI</span>
                 <span class="tag">Power Query</span>
-                <span class
+                <span class="tag">DAX</span>
+              </div>
+            </div>
+            <a href="https://github.com/LaisMelo22/Power-BI" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="project-card" data-category="bi">
+          <img class="project-thumb" src="assets/nexacore_painel.png" alt="Dashboard Nexa Core" onerror="this.style.display='none'">
+          <div class="project-content">
+            <div>
+              <div class="project-category">Power BI • Vendas & Varejo</div>
+              <h3>Nexa Core — Painel de Faturamento</h3>
+              <p>
+                Dashboard gerencial acompanhando receita, produtos vendidos, ticket médio, faturamento por marca, mapa global e menu retrátil de filtros por canal e região.
+              </p>
+              <div class="tags">
+                <span class="tag">Power BI</span>
+                <span class="tag">DAX</span>
+                <span class="tag">Storytelling</span>
+              </div>
+            </div>
+            <a href="https://github.com/LaisMelo22/Power-BI" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="project-card" data-category="bi dados">
+          <img class="project-thumb" src="assets/cultura_pagina1.png" alt="Consumo Cultural Brasileiro no Google Trends" onerror="this.style.display='none'">
+          <div class="project-content">
+            <div>
+              <div class="project-category">Power BI • Cultura & Estatística</div>
+              <h3>Consumo Cultural Brasileiro (Google Trends)</h3>
+              <p>
+                Análise de interesse de busca entre 2021 e 2026 para Cinema Nacional e MPB, comparando o efeito Oscar e períodos eleitorais com testes de hipótese (teste t).
+              </p>
+              <div class="tags">
+                <span class="tag">Power BI</span>
+                <span class="tag">Google Trends</span>
+                <span class="tag">Estatística</span>
+              </div>
+            </div>
+            <a href="https://github.com/LaisMelo22/Power-BI" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="project-card" data-category="python">
+          <img class="project-thumb" src="assets/cadastro_vazio.png" alt="Sistema de Cadastro de Clientes em Tkinter" onerror="this.style.display='none'">
+          <div class="project-content">
+            <div>
+              <div class="project-category">Python • Desktop & CLI</div>
+              <h3>Sistema de Cadastro & Automações Python</h3>
+              <p>
+                Aplicação desktop de cadastro de clientes com interface Tkinter e exportação CSV, além de projetos de organização de arquivos, suporte com SQLite e jogos em Pygame.
+              </p>
+              <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Tkinter</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Pygame</span>
+              </div>
+            </div>
+            <a href="https://github.com/LaisMelo22/Python-Projetos-e-Automacoes" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <h2 class="section-title">Tecnologias e ferramentas</h2>
+      <p class="section-subtitle">Ferramentas que utilizo no dia a dia para construir análises, painéis e automações.</p>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h4>Dados & Banco de Dados</h4>
+          <ul>
+            <li>Python (Pandas, Streamlit)</li>
+            <li>SQL (MySQL, SQLite)</li>
+            <li>NoSQL (Cassandra)</li>
+            <li>R (em estudo)</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h4>Business Intelligence</h4>
+          <ul>
+            <li>Power BI</li>
+            <li>Power Query</li>
+            <li>DAX</li>
+            <li>Figma (design de dashboards)</li>
+          </ul>
+        </div>
+        <div class="skill-box">
+          <h4>IA & Automação</h4>
+          <ul>
+            <li>n8n</li>
+            <li>Gemini API & Groq API</li>
+            <li>Machine Learning</li>
+            <li>Git & GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="contact-box">
+        <h2>Vamos conversar?</h2>
+        <p>
+          Estou aberta a oportunidades remotas (estágio, trainee ou júnior) em Análise de Dados, BI, Engenharia de Dados, IA e Gestão de Projetos.
+        </p>
+        <div class="hero-buttons" style="justify-content: center;">
+          <a href="https://www.linkedin.com/in/laisdemelobastos/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Conectar no LinkedIn</a>
+          <a href="https://github.com/LaisMelo22" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Explorar GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Eliane Laís de Melo Bastos — Maceió, AL
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach((btn) => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const filter = button.getAttribute('data-filter');
+
+        projectCards.forEach((card) => {
+          const categories = (card.getAttribute('data-category') || '').split(' ');
+          if (filter === 'all' || categories.includes(filter)) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
