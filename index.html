@@ -294,8 +294,9 @@
 
     .project-thumb {
       width: 100%;
-      height: 185px;
+      height: 190px;
       object-fit: cover;
+      object-position: top center;
       border-bottom: 1px solid var(--border);
       background-color: #130f22;
       display: block;
@@ -505,18 +506,18 @@
       </div>
 
       <div class="projects-grid">
-        <article class="project-card" data-category="dados bi">
-          <img class="project-thumb" src="img/risco-credito.png" alt="Dashboard de Risco de Crédito" onerror="this.style.display='none'">
+        <article class="project-card" data-category="ia bi dados">
+          <img class="project-thumb" src="img/dashboard.png" alt="Dashboard de Inteligência Competitiva" onerror="this.style.display='none'">
           <div class="project-content">
             <div>
-              <div class="project-category">Dados & BI • Ponta a Ponta</div>
-              <h3>Estruturação de Dados e Risco de Crédito</h3>
+              <div class="project-category">IA & BI • Ponta a Ponta</div>
+              <h3>Inteligência Competitiva — Análise de Avaliações</h3>
               <p>
-                Pipeline completo de ingestão, saneamento e carga em banco SQLite com camada analítica em SQL, finalizado com dashboard executivo em Power BI e filtros por produto, faixa de renda e visão.
+                Monitoramento automatizado combinando Web Scraping, sumarização e análise de sentimento via Gemini LLM e dashboard interativo em Power BI com ranking de motivos.
               </p>
               <div class="tags">
                 <span class="tag">Python</span>
-                <span class="tag">SQL / SQLite</span>
+                <span class="tag">Gemini LLM</span>
                 <span class="tag">Power BI</span>
                 <span class="tag">Figma</span>
               </div>
@@ -526,13 +527,13 @@
         </article>
 
         <article class="project-card" data-category="ia python">
-          <img class="project-thumb" src="img/llm-evaluator.png" alt="LLM Evaluator em Streamlit" onerror="this.style.display='none'">
+          <img class="project-thumb" src="img/interface.png" alt="Avaliador de Respostas de LLMs" onerror="this.style.display='none'">
           <div class="project-content">
             <div>
               <div class="project-category">IA • Benchmarking</div>
               <h3>LLM Evaluator</h3>
               <p>
-                Aplicação interativa em Streamlit para comparar respostas de modelos (Gemini e Groq/OpenAI) considerando latência, uso de tokens, custo estimado e avaliação humana registrada em CSV.
+                Aplicação interativa em Streamlit para comparar respostas lado a lado (Gemini vs. Groq/OpenAI) considerando latência, consumo de tokens, custo estimado e avaliação humana.
               </p>
               <div class="tags">
                 <span class="tag">Python</span>
@@ -546,13 +547,13 @@
         </article>
 
         <article class="project-card" data-category="bi dados">
-          <img class="project-thumb" src="img/logistica-otd.png" alt="Dashboard de Logística OTD" onerror="this.style.display='none'">
+          <img class="project-thumb" src="img/logistica_geral.png" alt="Dashboard de Logística OTD" onerror="this.style.display='none'">
           <div class="project-content">
             <div>
               <div class="project-category">Power BI • Logística</div>
               <h3>Dashboard de Performance Logística (OTD)</h3>
               <p>
-                Monitoramento de entregas no prazo (On-Time Delivery) com tratamento em Power Query, medidas em DAX e filtros dinâmicos para apoiar a tomada de decisão operacional.
+                Monitoramento de entregas no prazo (On-Time Delivery) com evolução mensal, ranking de desvios, análise de causa raiz e filtros por transportadora, mês e tipo de frete.
               </p>
               <div class="tags">
                 <span class="tag">Power BI</span>
@@ -565,17 +566,17 @@
         </article>
 
         <article class="project-card" data-category="bi">
-          <img class="project-thumb" src="img/cinema-mpb.png" alt="Dashboard Cinema Brasileiro e MPB" onerror="this.style.display='none'">
+          <img class="project-thumb" src="img/nexacore_painel.png" alt="Dashboard Nexa Core" onerror="this.style.display='none'">
           <div class="project-content">
             <div>
-              <div class="project-category">Power BI • Cultura & Tendências</div>
-              <h3>Cinema Brasileiro & MPB no Google Trends</h3>
+              <div class="project-category">Power BI • Vendas & Varejo</div>
+              <h3>Nexa Core — Painel de Faturamento</h3>
               <p>
-                Análise de interesse de busca durante campanhas de premiação internacional, acompanhando picos de engajamento do público ao longo do tempo.
+                Dashboard gerencial acompanhando receita, produtos vendidos, ticket médio, faturamento por marca, mapa global e menu retrátil de filtros por canal e região.
               </p>
               <div class="tags">
                 <span class="tag">Power BI</span>
-                <span class="tag">Google Trends</span>
+                <span class="tag">DAX</span>
                 <span class="tag">Storytelling</span>
               </div>
             </div>
@@ -583,33 +584,33 @@
           </div>
         </article>
 
-        <article class="project-card" data-category="ia">
-          <img class="project-thumb" src="img/n8n-ia.png" alt="Workflows no n8n com IA" onerror="this.style.display='none'">
+        <article class="project-card" data-category="bi dados">
+          <img class="project-thumb" src="img/cultura_pagina1.png" alt="Consumo Cultural Brasileiro no Google Trends" onerror="this.style.display='none'">
           <div class="project-content">
             <div>
-              <div class="project-category">Automação • IA</div>
-              <h3>Workflows no n8n com IA Generativa</h3>
+              <div class="project-category">Power BI • Cultura & Estatística</div>
+              <h3>Consumo Cultural Brasileiro (Google Trends)</h3>
               <p>
-                Fluxos automatizados integrando formulários e envio de e-mails para qualificação de pedidos, além de agente conversacional com Groq API e memória de sessão.
+                Análise de interesse de busca entre 2021 e 2026 para Cinema Nacional e MPB, comparando o efeito Oscar e períodos eleitorais com testes de hipótese (teste t).
               </p>
               <div class="tags">
-                <span class="tag">n8n</span>
-                <span class="tag">Groq API</span>
-                <span class="tag">Automação</span>
+                <span class="tag">Power BI</span>
+                <span class="tag">Google Trends</span>
+                <span class="tag">Estatística</span>
               </div>
             </div>
-            <a href="https://github.com/LaisMelo22" target="_blank" rel="noopener noreferrer" class="project-link">Ver no GitHub →</a>
+            <a href="https://github.com/LaisMelo22/Power-BI" target="_blank" rel="noopener noreferrer" class="project-link">Ver repositório →</a>
           </div>
         </article>
 
         <article class="project-card" data-category="python">
-          <img class="project-thumb" src="img/python-projetos.png" alt="Projetos e Automações em Python" onerror="this.style.display='none'">
+          <img class="project-thumb" src="img/cadastro_vazio.png" alt="Sistema de Cadastro de Clientes em Tkinter" onerror="this.style.display='none'">
           <div class="project-content">
             <div>
               <div class="project-category">Python • Desktop & CLI</div>
-              <h3>Projetos e Automações em Python</h3>
+              <h3>Sistema de Cadastro & Automações Python</h3>
               <p>
-                Coleção de aplicações práticas incluindo cadastro de clientes com interface Tkinter, automação de organização de arquivos, simulação de suporte com consulta em SQLite e jogos em Pygame.
+                Aplicação desktop de cadastro de clientes com interface Tkinter e exportação CSV, além de projetos de organização de arquivos, suporte com SQLite e jogos em Pygame.
               </p>
               <div class="tags">
                 <span class="tag">Python</span>
